@@ -36,7 +36,7 @@
 - `Virtual_Avatar_Studio`（對話別名 `v-skin`）：虛擬形象開發總專案，目前以 `01_角色/Rin`（凜）與 `01_角色/Baozi`（包子）分區管理；使用自訂編號，對照表見其 AGENTS.md。
 - `後室行走模擬器原型`：已拆分為獨立 repo；本層只保留輕量入口，正式來源見其 README 與 `registry/projects.md`。
 - `異調童話`：劇情 ADV + 城市地圖探索，屬伊洛世界。
-- `黑貓槍手與小公主魔法師`：小說，屬伊洛世界。
+- `黑貓槍手與小公主魔法師`（暫名）：已拆分為 `black-cat-project` 獨立 repo；本層只保留輕量入口，正式來源見其 README 與 `registry/projects.md`。
 - `驚蟄`：小說／Ren'Py 視覺小說，與伊洛世界有連動。
 
 每個完整專案或輕量入口都有自己的 `AGENTS.md`，進入時必讀。
